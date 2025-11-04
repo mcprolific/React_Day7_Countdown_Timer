@@ -1,0 +1,122 @@
+/* Countdown Container */
+.countdown-container {
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+  margin-top: 60px;
+  background: #f5f7fa;
+  padding: 30px;
+  border-radius: 15px;
+  width: 400px;
+  margin-left: auto;
+  margin-right: auto;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+
+  /* Center the container in the middle of the viewport */
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* Title */
+.countdown-container h1 {
+  font-size: 22px;
+  color: #222;
+}
+
+/* Timer Display */
+.time-display {
+  margin: 20px 0;
+  font-size: 26px;
+  color: #333;
+  font-weight: bold;
+  background: #fff;
+  padding: 15px;
+  border-radius: 10px;
+  letter-spacing: 1px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.time-display span {
+  color: #2e86de;
+  font-weight: bold;
+}
+
+/* Event Started Text */
+.started-text {
+  color: #27ae60;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+/* Target Date */
+.target-date {
+  margin-top: 15px;
+  color: #555;
+  font-size: 16px;
+}
+
+/* Date Input */
+.date-input {
+  margin-top: 20px;
+}
+
+.date-field {
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+  margin-left: 8px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .countdown-container {
+    width: 85%;
+    padding: 25px;
+  }
+
+  .countdown-container h1 {
+    font-size: 20px;
+  }
+
+  .time-display {
+    font-size: 22px;
+    padding: 12px;
+  }
+
+  .date-field {
+    width: 90%;
+    margin-top: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .countdown-container {
+    width: 90%;
+    padding: 20px;
+  }
+
+  .countdown-container h1 {
+    font-size: 18px;
+  }
+
+  .time-display {
+    font-size: 20px;
+    padding: 10px;
+  }
+
+  .started-text {
+    font-size: 24px;
+  }
+
+  .target-date {
+    font-size: 14px;
+  }
+
+  .date-field {
+    width: 100%;
+    margin-top: 10px;
+    font-size: 14px;
+  }
+}
